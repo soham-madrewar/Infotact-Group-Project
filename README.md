@@ -241,19 +241,7 @@ MeshWeaver uses `cloudpickle` to deserialize transferred tasks. Deserializing un
 
 Secure peer communication and cryptographic verification are planned for future development.
 
-## Contributors
 
-**Internship group repository maintained by:** Soham Madrewar (`soham-madrewar`)
-
-**Shared project implementation:** Supriya and project team. Imported with permission from the `supriya-dev` branch; this repository's import commits represent migration, not original authorship.
-
-**Original team source:** [MeshWeaver / supriya-dev](https://github.com/supriya-j06/MeshWeaver/tree/supriya-dev)
-
-**This repository:** [Infotact Group Project](https://github.com/soham-madrewar/Infotact-Group-Project)
-
-**Internship:** Infotact Solutions group project
-
----
 
 *Building decentralized task execution through asynchronous peer communication, dynamic discovery and resource sharing.*
 
