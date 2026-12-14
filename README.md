@@ -256,3 +256,7 @@ Secure peer communication and cryptographic verification are planned for future 
 ---
 
 *Building decentralized task execution through asynchronous peer communication, dynamic discovery and resource sharing.*
+
+## Interactive local demo
+
+After installing dependencies, run `python main.py`. Three loopback peers start discovery and gossip automatically. The menu displays peers, local resources and received gossip updates, and runs a local arithmetic task. This menu does not expose a remote code execution server. Allow several seconds for gossip updates. Ports 8888–8890 and 9888–9890 must be free. Runtime verification is pending.
